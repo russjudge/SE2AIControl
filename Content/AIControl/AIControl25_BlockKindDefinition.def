@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.1331",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.1331"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockKindDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "2732cfb2-3357-4f9f-ba6b-53580fae1109",
+    "Name": "AI Control",
+    "Description": "Flies the ship it is on. It can follow you or another of your ships, or fly a route you recorded, and it can defend itself or attack threats. Its settings are on the terminal's Control page; recording and playback can go on a cockpit's toolbar.",
+    "OrderingPriority": 0,
+    "BlockGroups": [
+      {
+        "Key": "2732cfb2-3357-4f9f-ba6b-53580faeb150",
+        "Value": "2732cfb2-3357-4f9f-ba6b-53580fae110a"
+      }
+    ]
+  }
+}

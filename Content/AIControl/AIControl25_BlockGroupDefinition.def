@@ -1,0 +1,20 @@
+{
+  "$Bundles": {
+    "Game2": "2.3.0.1331",
+    "System.Runtime": "1.0.0.0",
+    "VRage": "2.3.0.1331"
+  },
+  "$Type": "Game2:Keen.Game2.Simulation.StreamedUI.Categories.BlockGroupDefinitionObjectBuilder",
+  "$Value": {
+    "Guid": "2732cfb2-3357-4f9f-ba6b-53580fae110a",
+    "Name": "AI Control",
+    "Order": 24,
+    "Subcategories": [
+      {
+        "Key": "2732cfb2-3357-4f9f-ba6b-53580faeb151",
+        "Value": "2b1fbba1-2cf7-46b4-b1fa-4270eee6be44"
+      }
+    ],
+    "BlockKinds": []
+  }
+}
